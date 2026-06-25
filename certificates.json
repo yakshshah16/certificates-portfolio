@@ -1,0 +1,191 @@
+[
+  {
+    "title": "CompTIA Data+ ce",
+    "issuer": "CompTIA",
+    "category": "Data",
+    "year": "2026",
+    "description": "Certification covering data concepts, analytics, visualization, governance, and data-driven decision making.",
+    "skills": ["Data Analysis", "Data Governance", "Reporting", "Visualization"],
+    "file": "certificates/comptia-data-ce.pdf"
+  },
+  {
+    "title": "AI Capabilities and Limitations",
+    "issuer": "Anthropic",
+    "category": "AI",
+    "year": "2026",
+    "description": "Course covering practical AI capabilities, limitations, responsible usage, and effective AI-assisted workflows.",
+    "skills": ["Artificial Intelligence", "Responsible AI", "AI Literacy", "Prompting"],
+    "file": "certificates/anthropic-ai-capabilities-limitations.pdf"
+  },
+  {
+    "title": "AI Fluency for Educators",
+    "issuer": "Anthropic",
+    "category": "AI Fluency",
+    "year": "2026",
+    "description": "Anthropic course focused on applying AI fluency concepts in education, teaching, and learning environments.",
+    "skills": ["AI Fluency", "Education Technology", "Responsible AI", "Teaching"],
+    "file": "certificates/anthropic-ai-fluency-educators.pdf"
+  },
+  {
+    "title": "AI Fluency for Nonprofits",
+    "issuer": "Anthropic",
+    "category": "AI Fluency",
+    "year": "2026",
+    "description": "Course focused on using AI responsibly in nonprofit workflows, operations, communication, and productivity.",
+    "skills": ["AI Fluency", "Responsible AI", "Nonprofit Technology", "Productivity"],
+    "file": "certificates/anthropic-ai-fluency-nonprofits.pdf"
+  },
+  {
+    "title": "AI Fluency for Small Businesses",
+    "issuer": "Anthropic",
+    "category": "AI Fluency",
+    "year": "2026",
+    "description": "Course covering practical AI use cases for small businesses, including productivity, communication, and workflow support.",
+    "skills": ["AI Fluency", "Business Productivity", "AI Workflows", "Responsible AI"],
+    "file": "certificates/anthropic-ai-fluency-small-businesses.pdf"
+  },
+  {
+    "title": "AI Fluency for Students",
+    "issuer": "Anthropic",
+    "category": "AI Fluency",
+    "year": "2026",
+    "description": "Course focused on AI fluency, responsible student use of AI, learning support, and practical AI-assisted study workflows.",
+    "skills": ["AI Fluency", "Responsible AI", "Learning", "Productivity"],
+    "file": "certificates/anthropic-ai-fluency-students.pdf"
+  },
+  {
+    "title": "AI Fluency Framework and Foundations",
+    "issuer": "Anthropic",
+    "category": "AI Fluency",
+    "year": "2026",
+    "description": "Foundational course covering the AI fluency framework, practical AI usage, prompting concepts, and responsible AI interaction.",
+    "skills": ["AI Fluency", "Prompt Engineering", "Responsible AI", "AI Foundations"],
+    "file": "certificates/anthropic-ai-fluency-framework.pdf"
+  },
+  {
+    "title": "Building with the Claude API",
+    "issuer": "Anthropic",
+    "category": "Claude API",
+    "year": "2026",
+    "description": "Course focused on building applications with the Claude API, including API workflows, model interaction, and application integration.",
+    "skills": ["Claude API", "API Integration", "AI Applications", "Backend Development"],
+    "file": "certificates/anthropic-building-with-claude-api.pdf"
+  },
+  {
+    "title": "CAHIIM",
+    "issuer": "CAHIIM",
+    "category": "Healthcare Informatics",
+    "year": "2026",
+    "description": "Certificate related to healthcare informatics, accreditation, academic assessment, and health information management standards.",
+    "skills": ["Healthcare Informatics", "Accreditation", "Health Information", "Assessment"],
+    "file": "certificates/cahiim.pdf"
+  },
+  {
+    "title": "Claude Code in Action",
+    "issuer": "Anthropic",
+    "category": "Claude Code",
+    "year": "2026",
+    "description": "Course focused on using Claude Code for software development workflows, code understanding, and AI-assisted engineering tasks.",
+    "skills": ["Claude Code", "Software Development", "AI Coding", "Developer Productivity"],
+    "file": "certificates/anthropic-claude-code-in-action.pdf"
+  },
+  {
+    "title": "Claude Platform 101",
+    "issuer": "Anthropic",
+    "category": "Claude",
+    "year": "2026",
+    "description": "Introductory course covering the Claude platform, model capabilities, product concepts, and applied AI usage.",
+    "skills": ["Claude", "AI Platform", "Prompting", "Generative AI"],
+    "file": "certificates/anthropic-claude-platform-101.pdf"
+  },
+  {
+    "title": "Claude with Amazon Bedrock",
+    "issuer": "Anthropic",
+    "category": "Cloud AI",
+    "year": "2026",
+    "description": "Course focused on using Claude through Amazon Bedrock for cloud-based generative AI application workflows.",
+    "skills": ["Claude", "Amazon Bedrock", "AWS", "Cloud AI"],
+    "file": "certificates/anthropic-claude-amazon-bedrock.pdf"
+  },
+  {
+    "title": "Claude with Google Cloud Vertex AI",
+    "issuer": "Anthropic",
+    "category": "Cloud AI",
+    "year": "2026",
+    "description": "Course focused on using Claude with Google Cloud Vertex AI for cloud-based AI development and deployment workflows.",
+    "skills": ["Claude", "Google Cloud", "Vertex AI", "Cloud AI"],
+    "file": "certificates/anthropic-claude-google-cloud-vertex-ai.pdf"
+  },
+  {
+    "title": "Claude 101",
+    "issuer": "Anthropic",
+    "category": "Claude",
+    "year": "2026",
+    "description": "Foundational course covering Claude usage, capabilities, prompting practices, and practical generative AI workflows.",
+    "skills": ["Claude", "Generative AI", "Prompt Engineering", "AI Literacy"],
+    "file": "certificates/anthropic-claude-101.pdf"
+  },
+  {
+    "title": "Claude Code 101",
+    "issuer": "Anthropic",
+    "category": "Claude Code",
+    "year": "2026",
+    "description": "Introductory course covering Claude Code concepts, AI-assisted development, coding workflows, and developer productivity.",
+    "skills": ["Claude Code", "AI Coding", "Software Development", "Developer Tools"],
+    "file": "certificates/anthropic-claude-code-101.pdf"
+  },
+  {
+    "title": "Introduction to Agent Skills",
+    "issuer": "Anthropic",
+    "category": "AI Agents",
+    "year": "2026",
+    "description": "Course introducing agent skills, AI tool usage, task-oriented workflows, and agentic AI concepts.",
+    "skills": ["AI Agents", "Agent Skills", "Tool Use", "Workflow Automation"],
+    "file": "certificates/anthropic-introduction-agent-skills.pdf"
+  },
+  {
+    "title": "Introduction to Claude Cowork",
+    "issuer": "Anthropic",
+    "category": "Claude",
+    "year": "2026",
+    "description": "Course introducing Claude Cowork concepts and AI-assisted collaboration workflows.",
+    "skills": ["Claude", "AI Collaboration", "Productivity", "Generative AI"],
+    "file": "certificates/anthropic-introduction-claude-cowork.pdf"
+  },
+  {
+    "title": "Introduction to Model Context Protocol",
+    "issuer": "Anthropic",
+    "category": "MCP",
+    "year": "2026",
+    "description": "Course introducing Model Context Protocol concepts for connecting AI systems with tools, data, and external context.",
+    "skills": ["Model Context Protocol", "MCP", "AI Tools", "AI Integration"],
+    "file": "certificates/anthropic-introduction-model-context-protocol.pdf"
+  },
+  {
+    "title": "Introduction to Subagents",
+    "issuer": "Anthropic",
+    "category": "AI Agents",
+    "year": "2026",
+    "description": "Course introducing subagents, multi-agent task decomposition, and AI-assisted workflow coordination.",
+    "skills": ["AI Agents", "Subagents", "Task Automation", "Agentic AI"],
+    "file": "certificates/anthropic-introduction-subagents.pdf"
+  },
+  {
+    "title": "Model Context Protocol Advanced",
+    "issuer": "Anthropic",
+    "category": "MCP",
+    "year": "2026",
+    "description": "Advanced course covering Model Context Protocol concepts, tool integration, AI context management, and applied MCP workflows.",
+    "skills": ["Model Context Protocol", "MCP", "AI Integration", "Tool Use"],
+    "file": "certificates/anthropic-model-context-protocol-advanced.pdf"
+  },
+  {
+    "title": "Teaching AI Fluency",
+    "issuer": "Anthropic",
+    "category": "AI Fluency",
+    "year": "2026",
+    "description": "Course focused on teaching AI fluency concepts, responsible AI usage, and practical AI literacy skills.",
+    "skills": ["AI Fluency", "Teaching", "Responsible AI", "AI Literacy"],
+    "file": "certificates/anthropic-teaching-ai-fluency.pdf"
+  }
+]
